@@ -1290,7 +1290,7 @@ section.idle *,section.idle *::before,section.idle *::after{animation-play-state
 </section>
 </main>
 
-<footer>© <span id="year"></span> Aradhy Yadav · <small id="build">Build 28 Dec 2026, 6:25 PM</small></footer>
+<footer>© <span id="year"></span> Aradhy Yadav</footer>
 <button id="top" aria-label="Back to top">↑</button>
 <div class="toast" role="status"></div>
 <div class="prog"></div>
@@ -2748,11 +2748,6 @@ try { const b = localStorage.getItem("blend"); if (b) document.documentElement.d
   btn.onclick = toggle; pn.querySelector("#tuClose").onclick = toggle;
   addEventListener("keydown", e => { if ((e.key === "t" || e.key === "T") && !/INPUT|TEXTAREA|SELECT/.test((e.target.tagName || ""))) toggle(); });
 })();
-setTimeout(() => {
-  const res = Object.keys(IMG_MAP).map(k => (IMG_RES[k] ? "✔ " + IMG_RES[k] : "✖ " + k));
-  console.log("Page:", decodeURI(location.href), res);
-  toast("Page folder: " + decodeURI(location.href.replace(/[^/]*$/, "")) + "  |  " + res.join("  ·  "), 14000);
-}, 4000);
 
 // ===== Portfolio pass extras + top-left name =====
 (() => {
